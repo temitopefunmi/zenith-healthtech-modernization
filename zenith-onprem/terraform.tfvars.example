@@ -1,0 +1,21 @@
+# Copy to terraform.tfvars and edit values, or set environment variables
+location          = "location"
+prefix            = "zht"
+rg_name           = "rg-zenith-onprem"
+admin_user        = "name of admin"
+admin_password    = "Password123" # use a secure password in production
+ssh_public_key_path = "path to ssh key"
+sql_sa_password     = "Mypassword123!"
+win_sql_password = "Mypassword123!"
+vnet_cidr         = "10.10.0.0/16"
+subnet_core       = "10.10.1.0/24"
+subnet_jump       = "10.10.3.0/24"
+legacy_private_ip = "10.10.1.10"
+linux_private_ip  = "10.10.1.20"
+dc_private_ip   = "10.10.1.5"
+jump_enable       = true
+legacy_vm_size    = "Standard_D2s_v3"
+linux_vm_size     = "Standard_D2s_v3"
+dc_vm_size      = "Standard_D2s_v3"
+jump_sku          = "Standard_D2s_v3"
+app_repo_url      = "github-repo"
